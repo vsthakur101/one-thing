@@ -1,0 +1,259 @@
+{
+  "v": 1,
+  "courses": [
+    {
+      "id": "b0a6ca5d",
+      "title": "Complete Python Developer: Zero to Mastery (part 1 of 2)",
+      "status": "active",
+      "chapters": [
+        {
+          "id": "bf42d484",
+          "title": "Introduction + Python Introduction (~47 min)",
+          "done": false
+        },
+        {
+          "id": "39bff5e5",
+          "title": "Python Basics, part 1 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "c955c733",
+          "title": "Python Basics, part 2 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "44998742",
+          "title": "Python Basics, part 3 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "583ccf6d",
+          "title": "Python Basics, part 4 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "974f0445",
+          "title": "Python Basics, part 5 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "370ca359",
+          "title": "Python Basics, part 6 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "8a0a959c",
+          "title": "Python Basics, part 7 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "26254886",
+          "title": "A.I. & How to Use ChatGPT (~17 min)",
+          "done": false
+        },
+        {
+          "id": "4b00379c",
+          "title": "Python Basics 2, part 1 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "8a72e638",
+          "title": "Python Basics 2, part 2 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "464b4b29",
+          "title": "Python Basics 2, part 3 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "857beebd",
+          "title": "Python Basics 2, part 4 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "b16bf919",
+          "title": "Python Basics 2, part 5 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "5cbc4d80",
+          "title": "Python Basics 2, part 6 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "c287f703",
+          "title": "Python Basics 2, part 7 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "a6617d46",
+          "title": "Developer Environment, part 1 of 2 (~32 min)",
+          "done": false
+        },
+        {
+          "id": "4f795211",
+          "title": "Developer Environment, part 2 of 2 (~32 min)",
+          "done": false
+        },
+        {
+          "id": "be5ad21a",
+          "title": "Advanced Python: Object Oriented Programming, part 1 of 4 (~30 min)",
+          "done": false
+        },
+        {
+          "id": "e8ad7246",
+          "title": "Advanced Python: Object Oriented Programming, part 2 of 4 (~30 min)",
+          "done": false
+        },
+        {
+          "id": "5ab2d7fe",
+          "title": "Advanced Python: Object Oriented Programming, part 3 of 4 (~30 min)",
+          "done": false
+        },
+        {
+          "id": "4e7a027c",
+          "title": "Advanced Python: Object Oriented Programming, part 4 of 4 (~30 min)",
+          "done": false
+        },
+        {
+          "id": "7ac4d37c",
+          "title": "Advanced Python: Functional Programming, part 1 of 2 (~36 min)",
+          "done": false
+        },
+        {
+          "id": "012b94d5",
+          "title": "Advanced Python: Functional Programming, part 2 of 2 (~36 min)",
+          "done": false
+        },
+        {
+          "id": "bf50f72f",
+          "title": "Advanced Python: Decorators (~31 min)",
+          "done": false
+        },
+        {
+          "id": "cafb4bcd",
+          "title": "Advanced Python: Error Handling (~28 min)",
+          "done": false
+        }
+      ],
+      "deadline": "2026-12-31",
+      "createdAt": 1795932853984
+    },
+    {
+      "id": "6ebd5055",
+      "title": "AI Coding Crash Course (Matt Pocock)",
+      "status": "queued",
+      "chapters": [
+        {
+          "id": "b0ccdbef",
+          "title": "Before We Start: setup and exercises (~23 min)",
+          "done": true
+        },
+        {
+          "id": "6b88099e",
+          "title": "Before We Start: migrations, reset, request logger, Discord (~14 min)",
+          "done": false
+        },
+        {
+          "id": "f91d3a02",
+          "title": "Concepts: models, harnesses, non-determinism, turns (~16 min)",
+          "done": false
+        },
+        {
+          "id": "f4a05715",
+          "title": "Concepts: sessions, context, smart/dumb zone, cost (~19 min)",
+          "done": false
+        },
+        {
+          "id": "4f227da6",
+          "title": "Concepts: hallucination, effort, choosing a model, subagents (~23 min)",
+          "done": false
+        },
+        {
+          "id": "08e4b406",
+          "title": "Getting To Know Claude Code: session, IDE, bash, permissions (~23 min)",
+          "done": false
+        },
+        {
+          "id": "7ea2e97f",
+          "title": "Fundamentals: starting context and killing bloat (~12 min)",
+          "done": false
+        },
+        {
+          "id": "badc3d2e",
+          "title": "Fundamentals: codebase exploration and the /teach skill (~17 min)",
+          "done": false
+        },
+        {
+          "id": "f9496845",
+          "title": "Fundamentals: build a feature, why plan mode sucks (~13 min)",
+          "done": false
+        },
+        {
+          "id": "6b198440",
+          "title": "Fundamentals: the Grill-Execute-Clear loop (~14 min)",
+          "done": false
+        },
+        {
+          "id": "5692da06",
+          "title": "Fundamentals: compaction, handoffs, auto-compaction (~22 min)",
+          "done": false
+        },
+        {
+          "id": "5baf909f",
+          "title": "Steering: the steering map and pointers (~15 min)",
+          "done": false
+        },
+        {
+          "id": "60784e8e",
+          "title": "Steering: agent skills (~11 min)",
+          "done": false
+        },
+        {
+          "id": "71bffb6c",
+          "title": "Steering: navigation pointers and pruning (~10 min)",
+          "done": false
+        },
+        {
+          "id": "3248dea2",
+          "title": "Steering: trying out pruning, automatic memory (~20 min)",
+          "done": false
+        },
+        {
+          "id": "1d7b8daa",
+          "title": "Shipping: big tasks, issue tracker, writing specs (~22 min)",
+          "done": false
+        },
+        {
+          "id": "8cf498da",
+          "title": "Shipping: split features into tickets, run them (~13 min)",
+          "done": false
+        },
+        {
+          "id": "e28fa2be",
+          "title": "Shipping: executing your tickets (solution), keep your specs? (~20 min)",
+          "done": false
+        },
+        {
+          "id": "615be394",
+          "title": "Shipping: rerouting, /goal, coding standards, wrap-up (~14 min)",
+          "done": false
+        }
+      ],
+      "deadline": "2027-01-26",
+      "createdAt": 1795933026685
+    }
+  ],
+  "sessions": [],
+  "thoughts": [],
+  "ladder": {
+    "step": 0,
+    "completedInRow": 0,
+    "abandonedInRow": 0
+  },
+  "settings": {
+    "ifThenCue": ""
+  },
+  "swapLog": []
+}

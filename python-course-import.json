@@ -1,0 +1,155 @@
+{
+  "v": 1,
+  "courses": [
+    {
+      "id": "b0a6ca5d",
+      "title": "Complete Python Developer: Zero to Mastery (part 1 of 2)",
+      "status": "active",
+      "chapters": [
+        {
+          "id": "bf42d484",
+          "title": "Introduction + Python Introduction (~47 min)",
+          "done": false
+        },
+        {
+          "id": "39bff5e5",
+          "title": "Python Basics, part 1 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "c955c733",
+          "title": "Python Basics, part 2 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "44998742",
+          "title": "Python Basics, part 3 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "583ccf6d",
+          "title": "Python Basics, part 4 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "974f0445",
+          "title": "Python Basics, part 5 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "370ca359",
+          "title": "Python Basics, part 6 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "8a0a959c",
+          "title": "Python Basics, part 7 of 7 (~31 min)",
+          "done": false
+        },
+        {
+          "id": "26254886",
+          "title": "A.I. & How to Use ChatGPT (~17 min)",
+          "done": false
+        },
+        {
+          "id": "4b00379c",
+          "title": "Python Basics 2, part 1 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "8a72e638",
+          "title": "Python Basics 2, part 2 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "464b4b29",
+          "title": "Python Basics 2, part 3 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "857beebd",
+          "title": "Python Basics 2, part 4 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "b16bf919",
+          "title": "Python Basics 2, part 5 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "5cbc4d80",
+          "title": "Python Basics 2, part 6 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "c287f703",
+          "title": "Python Basics 2, part 7 of 7 (~29 min)",
+          "done": false
+        },
+        {
+          "id": "a6617d46",
+          "title": "Developer Environment, part 1 of 2 (~32 min)",
+          "done": false
+        },
+        {
+          "id": "4f795211",
+          "title": "Developer Environment, part 2 of 2 (~32 min)",
+          "done": false
+        },
+        {
+          "id": "be5ad21a",
+          "title": "Advanced Python: Object Oriented Programming, part 1 of 4 (~30 min)",
+          "done": false
+        },
+        {
+          "id": "e8ad7246",
+          "title": "Advanced Python: Object Oriented Programming, part 2 of 4 (~30 min)",
+          "done": false
+        },
+        {
+          "id": "5ab2d7fe",
+          "title": "Advanced Python: Object Oriented Programming, part 3 of 4 (~30 min)",
+          "done": false
+        },
+        {
+          "id": "4e7a027c",
+          "title": "Advanced Python: Object Oriented Programming, part 4 of 4 (~30 min)",
+          "done": false
+        },
+        {
+          "id": "7ac4d37c",
+          "title": "Advanced Python: Functional Programming, part 1 of 2 (~36 min)",
+          "done": false
+        },
+        {
+          "id": "012b94d5",
+          "title": "Advanced Python: Functional Programming, part 2 of 2 (~36 min)",
+          "done": false
+        },
+        {
+          "id": "bf50f72f",
+          "title": "Advanced Python: Decorators (~31 min)",
+          "done": false
+        },
+        {
+          "id": "cafb4bcd",
+          "title": "Advanced Python: Error Handling (~28 min)",
+          "done": false
+        }
+      ],
+      "deadline": "2026-12-31",
+      "createdAt": 1795932853984
+    }
+  ],
+  "sessions": [],
+  "thoughts": [],
+  "ladder": {
+    "step": 0,
+    "completedInRow": 0,
+    "abandonedInRow": 0
+  },
+  "settings": {
+    "ifThenCue": ""
+  },
+  "swapLog": []
+}
