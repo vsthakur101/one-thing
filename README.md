@@ -56,3 +56,19 @@ With the server running, open http://127.0.0.1:3000 in Safari (macOS Sonoma 14 o
 ## If `npm install` fails on better-sqlite3
 
 It is a native module. If no prebuilt file matches your Node version it compiles locally and needs the Xcode command line tools: `xcode-select --install`, then `npm install` again.
+
+## Start at login + daily nudge (macOS)
+
+The server starts when you log in, and a small dialog asks "Ten quiet minutes of <course>?" at a time you pick.
+It stays silent on days you already finished a session. Start opens the app.
+
+```bash
+npm run build                                   # once, and after any code change
+bash scripts/install-autostart.sh 19:00 daily   # or: 07:30 weekdays
+bash scripts/nudge.sh                           # try the dialog right now
+bash scripts/uninstall-autostart.sh             # remove both (data untouched)
+```
+
+Change the time by running the install command again. Server log: `~/Library/Logs/one-thing.log`.
+After changing code: `npm run build && launchctl kickstart -k gui/$(id -u)/com.onething.server`.
+If something else is using port 3000 (a terminal running `npm start`), stop it first.
